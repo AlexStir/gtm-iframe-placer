@@ -1,5 +1,5 @@
 homepage: "https://fortythreefour.pages.dev"
-documentation: "https://github.com/YOUR-GITHUB-USER/YOUR-REPO/blob/main/README.md"
+documentation: "https://github.com/AlexStir/gtm-iframe-placer/blob/main/README.md"
 versions:
-  - sha: PASTE-THE-COMMIT-SHA-AFTER-YOUR-FIRST-COMMIT
+  - sha: 03227a77b466f3cef903b516af5678b5466e40f8
     changeNotes: First release.
