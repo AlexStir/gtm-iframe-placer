@@ -1,0 +1,5 @@
+homepage: "https://fortythreefour.pages.dev"
+documentation: "https://github.com/YOUR-GITHUB-USER/YOUR-REPO/blob/main/README.md"
+versions:
+  - sha: PASTE-THE-COMMIT-SHA-AFTER-YOUR-FIRST-COMMIT
+    changeNotes: First release.
